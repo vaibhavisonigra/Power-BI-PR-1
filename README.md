@@ -1,3 +1,5 @@
+<img width="1600" height="138" alt="WhatsApp Image 2026-12-03 at 4 15 16 AM" src="https://github.com/user-attachments/assets/1e3d2619-0081-41d6-a4c1-28fae65c4f98" />
+
 # 📊 Superstore Sales Analysis
 
 ### Interactive Business Intelligence Dashboard | Microsoft Power BI
