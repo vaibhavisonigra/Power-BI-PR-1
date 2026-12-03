@@ -50,7 +50,8 @@ The objective is to make it easier to understand business performance and explor
 ## 🖼️ Dashboard Screenshot
 
 <p align="center">
-  <img src="assets/dashboard-preview.png" alt="Superstore Sales Analysis dashboard screenshot" width="100%">
+  <img <img width="450" height="251" alt="image" src="https://github.com/user-attachments/assets/acb174b2-a3d1-4406-8333-2c622bfff376" />
+>
 </p>
 
 ## 🧰 Tools & Technologies
