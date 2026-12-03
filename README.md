@@ -124,7 +124,7 @@ Keep only files that are actually included in your repository. The dataset and P
 
 ## 👩‍💻 Author
 
-**Your Name**  
+**Your vaibhavi**  
 Aspiring Data Analyst
 
 **Skills:** Excel | SQL | Power BI | Python
